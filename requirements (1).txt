@@ -1,0 +1,11 @@
+# Phase 1 dependencies (config, logging, validation)
+pydantic>=2.6.0
+pydantic-settings>=2.2.0
+pytest>=8.0.0
+
+# Added in later phases:
+# fastapi, uvicorn, httpx, deep-translator, gTTS
+
+# Voice input support
+SpeechRecognition>=3.10.0
+PyAudio>=0.2.14

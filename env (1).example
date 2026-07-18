@@ -1,0 +1,18 @@
+# Copy this file to .env and fill in real values. Never commit .env itself.
+
+APP_NAME="AI Language Translator"
+ENVIRONMENT=development
+
+# "free" works immediately with no API key (deep-translator, Phase 2).
+# "azure" requires AZURE_TRANSLATOR_KEY and AZURE_TRANSLATOR_REGION below.
+TRANSLATION_PROVIDER=free
+
+AZURE_TRANSLATOR_KEY=
+AZURE_TRANSLATOR_REGION=
+AZURE_TRANSLATOR_ENDPOINT=https://api.cognitive.microsofttranslator.com
+
+REQUEST_TIMEOUT_SECONDS=10
+MAX_TEXT_LENGTH=5000
+CACHE_MAX_SIZE=512
+
+LOG_LEVEL=INFO
